@@ -1,0 +1,48 @@
+{
+  "raw_rows": 340249,
+  "q1_cleaned_delivered_orders": 316981,
+  "q2_net_gmv_by_city": {
+    "Bengaluru": 48462857.55,
+    "Mumbai": 46677757.33,
+    "Gurugram": 27433529.67,
+    "Hyderabad": 27009626.22,
+    "Bombay": 8277959.76,
+    "Bangalore": 6153070.7,
+    "Blr": 6064248.04,
+    "Gurgaon": 4837244.18,
+    "Hyd": 4714912.75
+  },
+  "q3_night_share_since_launch_pct": 16.91,
+  "q4_night_aov_gmv": 474.18,
+  "q5_night_on_time_pct": 79.67,
+  "q6_night_cm_per_order_ex_store_cost": 48.65,
+  "store_nights_count": 895,
+  "night_store_fixed_cost_inr": 2058500.0,
+  "night_net_cm_after_store_cost": -1628679.45,
+  "q7_city_cm_night_ex_store_cost": {
+    "Hyd": 10540.61,
+    "Gurgaon": 11455.31,
+    "Blr": 12442.85,
+    "Bangalore": 13335.56,
+    "Bombay": 18726.02,
+    "Gurugram": 62523.02,
+    "Hyderabad": 68935.97,
+    "Mumbai": 114612.72,
+    "Bengaluru": 117248.5
+  },
+  "q8_night_repeat_rate_pct": 39.53,
+  "exp_summary": {
+    "control": {
+      "orders": 4115,
+      "customers": 2765,
+      "aov": 476.04,
+      "cm_per_order": 62.36
+    },
+    "free_delivery": {
+      "orders": 4720,
+      "customers": 2957,
+      "aov": 472.55,
+      "cm_per_order": 36.7
+    }
+  }
+}
